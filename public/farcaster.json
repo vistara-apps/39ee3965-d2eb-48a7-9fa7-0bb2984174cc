@@ -1,0 +1,14 @@
+{
+  "frame": {
+    "name": "SleepSync Base Mini App",
+    "homeUrl": "https://sleepsync.app/home",
+    "iconUrl": "https://sleepsync.app/icon.png",
+    "version": "next",
+    "webhookUrl": "https://sleepsync.app/api/farcaster/webhook",
+    "splashImageUrl": "https://sleepsync.app/splash.png",
+    "splashBackgroundColor": "#0a1929"
+  },
+  "accountAssociation": {
+    "header": "Connect your Farcaster account to SleepSync to unlock personalized insights and social challenges."
+  }
+}
